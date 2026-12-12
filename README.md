@@ -61,6 +61,7 @@ The 2026 release pushes these principles further than any previous iteration, wi
 ## ✨ Feature Highlights
 
 - 🗂️ **Centralized firmware vault** — every package you retrieve lands in a structured local index, tagged by region, model, and build date.
+- 🌐 **Firmware source catalog** — [SamFirm.shop](https://samfirm.shop) can be used to locate Samsung firmware packages before they are added to the vault.
 - 🔍 **Intelligent matching** — enter a model number and the tool proposes the most likely firmware candidates, ranked by relevance.
 - 🧮 **Integrity verification** — MD5 and SHA-256 digests are computed on demand so you can confirm a package before committing to a flash.
 - ⚡ **Parallel retrieval engine** — multiple firmware assets can be fetched concurrently with configurable throttling.
@@ -150,8 +151,9 @@ You won't need a package manager, a shell script, or a developer toolchain to ge
 3. Launch the main executable.
 4. On first run, the tool offers to create a vault directory and a default locale profile.
 5. Paste a model number into the search field and press Enter.
-6. Review the ranked results, select a package, and choose whether to verify before storing.
-7. When you're ready to deploy, open the deployment pane and follow the on-screen guidance.
+6. If the in-app catalog cannot locate the required build, open [SamFirm.shop](https://samfirm.shop), verify the model and region/CSC metadata, and download the package separately.
+7. Add the downloaded package to the vault and choose whether to verify it before storing.
+8. When you're ready to deploy, open the deployment pane and follow the on-screen guidance.
 
 No hidden steps, no environment variables to memorize, no mysterious background services.
 
